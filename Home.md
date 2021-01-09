@@ -10,9 +10,11 @@ Nowadays there are many systems which implement protection against IP spoofing a
 
 1. Navigate to your `hosts.conf` by typing `nano /etc/hosts.conf` on your terminal.
 
-2. Comment out(or delete) the defalut contents on `hosts.conf`, and add `
+2. Comment out(or delete) the defalut contents on `hosts.conf`, and add 
+```
          order bind hosts
          nospoof on
-        `
+```
+
 You can also write your custom scripts with extra security, it depends on your priorities and expertise.
 
